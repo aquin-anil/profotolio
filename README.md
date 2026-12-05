@@ -8,7 +8,7 @@ A personal developer portfolio showcasing my journey, interests, skills, and sel
 
 <br/>
 
-[![Live Website](https://img.shields.io/badge/🌐_Live_Website-Visit_Portfolio-00C8D7?style=for-the-badge)](https://profotolio-rust.vercel.app/)
+[![Live Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Now-00C8D7?style=for-the-badge&logo=vercel&logoColor=white)](https://v0-aquin.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/aquinanil79-web/profotolio)
 
 <br/>
@@ -116,9 +116,9 @@ http://localhost:3000
 
 ## 🌐 Live Demo
 
-Explore the deployed portfolio:
+Explore my personal portfolio:
 
-**[profotolio-rust.vercel.app](https://profotolio-rust.vercel.app/)**
+**[v0-aquin.vercel.app](https://v0-aquin.vercel.app/)**
 
 ## 👨‍💻 About Me
 
