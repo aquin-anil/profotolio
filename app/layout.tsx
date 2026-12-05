@@ -11,6 +11,9 @@ const siteUrl = 'https://v0-aquin.vercel.app'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  other: {
+    'google-site-verification': 'QPi9R0bFBroj6xpoSYsacRcVUXlCOIFNcmi6sBn7M7Y',
+  },
   title: 'Aquin Anil — Student & Aspiring Software Developer',
   description: 'Aquin Anil is a student and aspiring software developer from Kerala, India, interested in web development, cybersecurity, artificial intelligence, and software development.',
   keywords: [
