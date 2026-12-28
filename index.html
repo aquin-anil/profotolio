@@ -349,6 +349,12 @@ h1, h2, h3, h4 { font-weight: 700; color: var(--ink); font-family: 'Space Grotes
 .skill-card:hover .skill-icon-fallback { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.35); color: #fff; }
 .technology > span { color: var(--ink-faint); text-align: center; font-size: 10.5px; line-height: 1.3; max-width: 76px; font-family: 'JetBrains Mono', monospace; font-weight: 600; transition: color .15s ease; }
 .skill-card:hover .technology > span { color: var(--ink-on-dark-dim); }
+/* Keep every technology/tool label readable on the dark hover card. */
+.skill-card:hover .skill-card-header h3,
+.skill-card:hover .technology,
+.skill-card:hover .technology > span,
+.skill-card:hover .skill-card-footer { color: var(--ink-on-dark) !important; }
+.skill-card:hover .technology .skill-icon-fallback { color: #fff !important; }
 .skill-card-footer {
   display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-size: 11px; color: var(--ink-faint);
   font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; transition: color .15s ease;
